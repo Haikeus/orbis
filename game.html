@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cute Cats - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar (consistent across all pages) -->
+  <nav class="navbar">
+    <div class="nav-brand">🐱 Cute Cats</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="adopt.html">Adopt</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-cat" aria-hidden="true">🐱</div>
+    <div class="hero-content">
+      <h1>Welcome to Cute Cats 🐾</h1>
+      <p>Your purrfect destination for all things feline</p>
+      <a href="gallery.html" class="btn btn-primary">Browse Gallery</a>
+      <a href="adopt.html" class="btn btn-secondary">Adopt a Cat</a>
+    </div>
+  </section>
+
+  <!-- Featured Cats Section -->
+  <section class="section">
+    <h2 class="section-title">Featured Cats</h2>
+    <div class="card-grid">
+
+      <!-- Each card has a like button powered by JS -->
+      <div class="card" data-breed="persian">
+        <div class="card-emoji">😺</div>
+        <h3>Whiskers</h3>
+        <p>A fluffy Persian who loves belly rubs and sunny windowsills.</p>
+        <button class="like-btn" data-likes="0">
+          ❤️ <span class="like-count">0</span>
+        </button>
+      </div>
+
+      <div class="card" data-breed="siamese">
+        <div class="card-emoji">😸</div>
+        <h3>Luna</h3>
+        <p>A chatty Siamese with stunning blue eyes and endless curiosity.</p>
+        <button class="like-btn" data-likes="0">
+          ❤️ <span class="like-count">0</span>
+        </button>
+      </div>
+
+      <div class="card" data-breed="tabby">
+        <div class="card-emoji">😻</div>
+        <h3>Mochi</h3>
+        <p>An adventurous Tabby who rules the backyard kingdom.</p>
+        <button class="like-btn" data-likes="0">
+          ❤️ <span class="like-count">0</span>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Quick Stats -->
+  <section class="section stats-bar">
+    <div class="stat">🐈 <strong>120+</strong> Cats Adopted</div>
+    <div class="stat">🏠 <strong>45</strong> Foster Homes</div>
+    <div class="stat">💕 <strong>2,000+</strong> Happy Families</div>
+  </section>
+
+  <!-- Footer (consistent across all pages) -->
+  <footer class="footer">
+    <p>Made with ❤️ — HTML Editor</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
